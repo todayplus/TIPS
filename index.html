@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIPS 프로그램 안내 2026 | TIPS Program Guide</title>
+<meta name="description" content="민간투자주도형 기술창업지원(TIPS) 2026년 개편 기준 — 사업 종류·지원 규모·매칭 조건 총정리">
+<style>
+  :root{
+    --bg:#0d1117; --bg2:#111826; --card:#161d2b; --card2:#1c2434; --card3:#222b3d;
+    --line:#252e40; --txt:#e6edf6; --sub:#8b97ad; --dim:#5f6b80;
+    --accent:#4f8cff; --ok:#22d3a7; --warn:#f0a83e; --no:#f0603e; --purple:#8b7bff;
+    --c1:#4f8cff; --c2:#8b7bff; --c3:#22d3a7; --c4:#f0883e; --c5:#e35d9a; --c6:#5f6b80;
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f4f6fb;--bg2:#fff;--card:#fff;--card2:#f7f9fd;--card3:#eef2f9;
+          --line:#e3e8f0;--txt:#141b2b;--sub:#5b667a;--dim:#8792a6}
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);line-height:1.6;-webkit-font-smoothing:antialiased;
+    font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    background-image:radial-gradient(900px 500px at 10% -10%,rgba(79,140,255,.13),transparent 60%),
+                     radial-gradient(800px 500px at 95% 0%,rgba(139,123,255,.10),transparent 55%);
+    background-attachment:fixed}
+  .wrap{max-width:1220px;margin:0 auto;padding:30px 20px 70px}
+  a{color:inherit}
+
+  /* nav */
+  .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);margin:-30px -20px 26px;padding:11px 20px;
+    display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+  .topnav::-webkit-scrollbar{display:none}
+  .topnav a{padding:7px 13px;border-radius:8px;font-size:12.5px;font-weight:600;color:var(--sub);
+    text-decoration:none;white-space:nowrap;transition:.15s}
+  .topnav a:hover{background:var(--card2);color:var(--txt)}
+
+  header{margin-bottom:28px}
+  .eyebrow{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.2px;color:var(--accent);
+    background:rgba(79,140,255,.13);padding:5px 11px;border-radius:6px;margin-bottom:12px}
+  h1{font-size:30px;font-weight:800;letter-spacing:-.7px}
+  h1 small{display:block;font-size:14px;font-weight:500;color:var(--sub);letter-spacing:0;margin-top:6px}
+  .lede{margin-top:14px;font-size:14.5px;color:var(--sub);max-width:760px}
+
+  section{margin-top:44px;scroll-margin-top:70px}
+  h2{font-size:20px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;gap:10px}
+  h2::before{content:'';width:4px;height:19px;background:var(--accent);border-radius:2px}
+  h2 small{font-size:12px;font-weight:500;color:var(--dim);letter-spacing:0}
+  .sec-desc{margin:9px 0 18px;font-size:13.5px;color:var(--sub);max-width:820px}
+  h3{font-size:15px;font-weight:700;margin-bottom:10px}
+
+  /* KPI */
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:13px;margin-top:22px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 17px;position:relative;overflow:hidden}
+  .kpi::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--k)}
+  .kpi .l{font-size:11.5px;color:var(--sub);font-weight:600}
+  .kpi .v{font-size:24px;font-weight:800;margin-top:5px;letter-spacing:-.5px}
+  .kpi .v span{font-size:13px;font-weight:600;color:var(--sub)}
+  .kpi .s{font-size:11px;color:var(--dim);margin-top:3px}
+
+  /* generic card */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+
+  /* flow */
+  .flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .step{flex:1;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 16px;position:relative}
+  .step .n{width:22px;height:22px;border-radius:6px;background:var(--accent);color:#fff;font-size:11px;font-weight:800;
+    display:grid;place-items:center;margin-bottom:9px}
+  .step .t{font-size:13.5px;font-weight:700}
+  .step .e{font-size:10.5px;color:var(--dim);margin-top:2px}
+  .step .d{font-size:12px;color:var(--sub);margin-top:7px;line-height:1.5}
+
+  /* roadmap */
+  .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;margin-top:6px}
+  .rstage{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+  .rstage .rh{padding:11px 14px;font-size:12px;font-weight:800;color:#fff;letter-spacing:.3px}
+  .rstage .rb{padding:13px 14px}
+  .rstage .rn{font-size:14px;font-weight:700}
+  .rstage .re{font-size:10.5px;color:var(--dim);margin-top:2px}
+  .rstage ul{list-style:none;margin-top:10px;font-size:12px;color:var(--sub);display:grid;gap:5px}
+  .rstage li::before{content:'· ';color:var(--dim)}
+
+  /* program cards */
+  .pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column}
+  .pbar{height:3px}
+  .ph{padding:18px 20px 15px;border-bottom:1px solid var(--line)}
+  .pname{font-size:17px;font-weight:800;letter-spacing:-.3px}
+  .pen{font-size:11px;color:var(--dim);margin-top:3px}
+  .pamt{margin-top:12px;font-size:21px;font-weight:800;letter-spacing:-.5px}
+  .pamt span{font-size:12px;font-weight:600;color:var(--sub);margin-left:5px}
+  .pb{padding:6px 20px 18px;flex:1}
+  .row{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
+  .row:last-child{border:0}
+  .row .rk{flex:none;width:78px;color:var(--dim);font-weight:600}
+  .row .rv{flex:1;color:var(--txt)}
+  .badge{display:inline-block;font-size:9.5px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.3px;margin-left:6px}
+  .b-new{background:rgba(240,96,62,.16);color:#f0603e}
+  .b-up{background:rgba(34,211,167,.15);color:var(--ok)}
+  .b-core{background:rgba(79,140,255,.15);color:var(--accent)}
+
+  /* table */
+  .tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+  table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:640px}
+  th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--card2);font-size:11px;font-weight:800;color:var(--sub);letter-spacing:.4px;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:var(--card2)}
+  td strong{font-weight:700}
+  .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+  /* diagnostic */
+  .diag{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+  .field label{display:block;font-size:11.5px;font-weight:700;color:var(--sub);margin-bottom:6px}
+  .field select,.field input{width:100%;padding:10px 12px;border-radius:9px;border:1px solid var(--line);
+    background:var(--card2);color:var(--txt);font-size:13px;font-family:inherit;outline:none}
+  .field select:focus,.field input:focus{border-color:var(--accent)}
+  .results{margin-top:20px;display:grid;gap:10px}
+  .res{border:1px solid var(--line);border-radius:11px;padding:13px 15px;background:var(--card2);
+    display:flex;gap:13px;align-items:flex-start}
+  .res .ic{flex:none;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+  .res.y .ic{background:var(--ok)} .res.m .ic{background:var(--warn)} .res.n .ic{background:var(--dim)}
+  .res.y{border-color:rgba(34,211,167,.35)}
+  .res .rt{font-size:13.5px;font-weight:700}
+  .res .rr{font-size:12px;color:var(--sub);margin-top:3px}
+  .res .rr b{color:var(--txt);font-weight:600}
+
+  /* talking points */
+  .tp{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c2);border-radius:11px;padding:16px 18px}
+  .tp .q{font-size:13.5px;font-weight:700;margin-bottom:7px}
+  .tp .a{font-size:12.5px;color:var(--sub);line-height:1.65}
+  .tp .a b{color:var(--txt);font-weight:600}
+
+  /* callout */
+  .note{background:var(--card2);border:1px solid var(--line);border-radius:11px;padding:14px 16px;
+    font-size:12.5px;color:var(--sub);line-height:1.65}
+  .note b{color:var(--txt)}
+  .warnbox{border-color:rgba(240,168,62,.35);background:rgba(240,168,62,.07)}
+
+  /* links */
+  .lnk{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--card);
+    border:1px solid var(--line);border-radius:11px;text-decoration:none;transition:.15s}
+  .lnk:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .lnk .lt{flex:1;min-width:0}
+  .lnk .lk{font-size:13px;font-weight:700}
+  .lnk .le{font-size:11px;color:var(--dim);margin-top:1px}
+
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--dim);line-height:1.8}
+  @media(max-width:600px){.wrap{padding:22px 14px 50px}h1{font-size:23px}.row .rk{width:66px}}
+  @media print{body{background:#fff}.topnav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="topnav">
+  <a href="#intro">TIPS란</a>
+  <a href="#structure">지원 구조</a>
+  <a href="#roadmap">성장 로드맵</a>
+  <a href="#programs">사업 종류</a>
+  <a href="#compare">한눈에 비교</a>
+  <a href="#match">매칭 조건</a>
+  <a href="#diag">자가진단</a>
+  <a href="#bonus">가점 · 제외</a>
+  <a href="#process">절차 · 일정</a>
+  <a href="#talking">상담 포인트</a>
+  <a href="#links">공식 링크</a>
+</nav>
+
+<header>
+  <span class="eyebrow">2026 개편 기준 · UPDATED FOR FY2026</span>
+  <h1>TIPS 프로그램 안내
+    <small>TIPS — Tech Incubator Program for Startup · 민간투자주도형 기술창업지원</small>
+  </h1>
+  <p class="lede">
+    민간 투자사(운영사)가 먼저 투자·선별한 기술창업기업에 정부가 R&amp;D 자금을 매칭 지원하는 제도입니다.
+    2026년부터 <b>창업 → 성장 → 글로벌</b>로 이어지는 전주기 체계로 대폭 개편되었습니다.<br>
+    <span style="font-size:12.5px;color:var(--dim)">A government matching R&amp;D program for startups pre-selected and pre-invested by accredited private investors (Operators).</span>
+  </p>
+
+  <div class="kpis">
+    <div class="kpi" style="--k:var(--c1)"><div class="l">일반트랙 R&amp;D · General</div><div class="v">8<span>억원 / 2년</span></div><div class="s">5억 → 8억 상향</div></div>
+    <div class="kpi" style="--k:var(--c2)"><div class="l">딥테크트랙 · Deep-tech</div><div class="v">15<span>억원 / 3년</span></div><div class="s">12대 신산업 분야</div></div>
+    <div class="kpi" style="--k:var(--c3)"><div class="l">스케일업 팁스 · Scale-up</div><div class="v">30<span>억원 / 3년</span></div><div class="s">일반 20억 · 특화 30억</div></div>
+    <div class="kpi" style="--k:var(--c4)"><div class="l">글로벌 팁스 · Global</div><div class="v">60<span>억원 / 4년</span></div><div class="s">2026 신설 · 일반 50억</div></div>
+    <div class="kpi" style="--k:var(--c5)"><div class="l">DCP 생태계혁신형</div><div class="v">200<span>억원 / 4년</span></div><div class="s">대형 컨소시엄 과제</div></div>
+  </div>
+</header>
+
+<!-- ===== 1. TIPS란 ===== -->
+<section id="intro">
+  <h2>TIPS란 무엇인가 <small>What is TIPS</small></h2>
+  <p class="sec-desc">
+    이스라엘의 기술창업 지원 모델을 벤치마킹한 제도로, 정부가 직접 유망기업을 고르지 않고
+    <b>시장(민간 투자사)이 먼저 자기 돈을 투자한 기업</b>에 정부가 뒤따라 자금을 붙여주는 방식입니다.
+    "민간이 검증하고 정부가 증폭한다"는 것이 핵심 철학입니다.
+  </p>
+  <div class="grid3">
+    <div class="card">
+      <h3>① 민간이 먼저 검증</h3>
+      <p style="font-size:12.5px;color:var(--sub)">
+        정부 심사관이 아니라 실제로 손실 위험을 지는 VC·AC가 먼저 투자합니다.
+        운영사가 자기 자본을 넣었다는 사실 자체가 1차 스크리닝 역할을 합니다.
+        <span style="color:var(--dim)">Private investors screen first with their own capital.</span>
+      </p>
+    </div>
+    <div class="card">
+      <h3>② 정부가 R&amp;D로 증폭</h3>
+      <p style="font-size:12.5px;color:var(--sub)">
+        운영사 투자금에 정부가 연구개발비를 매칭합니다. 지분 희석 없이
+        <b>출연금(상환 의무 없는 지원금)</b> 형태로 받는 것이 가장 큰 매력입니다.
+        <span style="color:var(--dim)">Non-dilutive government R&amp;D grant on top of equity.</span>
+      </p>
+    </div>
+    <div class="card">
+      <h3>③ 보육·멘토링 동반</h3>
+      <p style="font-size:12.5px;color:var(--sub)">
+        단순 자금이 아니라 운영사의 보육공간 입주, 멘토링, 후속투자 연계, 글로벌 진출까지
+        패키지로 제공됩니다. 선정 기업은 지정 보육공간 입주 의무가 있습니다.
+        <span style="color:var(--dim)">Mandatory incubation space + mentoring package.</span>
+      </p>
+    </div>
+  </div>
+  <div class="note" style="margin-top:14px">
+    <b>주관 체계 ·  Governance</b> — 주관부처: 중소벤처기업부(MSS) / 전문기관: 중소기업기술정보진흥원(TIPA) /
+    업무지원기관: 한국엔젤투자협회(KBAN)·한국벤처캐피탈협회(KVCA) / 접수 시스템: 범부처통합연구지원시스템(IRIS)
+  </div>
+</section>
+
+<!-- ===== 2. 지원 구조 ===== -->
+<section id="structure">
+  <h2>자금 구조 이해하기 <small>How the money is structured</small></h2>
+  <p class="sec-desc">
+    고객사가 가장 많이 오해하는 부분입니다. <b>정부지원금 8억이 전부 공짜로 들어오는 것이 아니라</b>,
+    총 연구개발비의 75% 이내가 정부 몫이고 나머지 25% 이상은 기업이 부담해야 합니다.
+  </p>
+  <div class="grid2">
+    <div class="card">
+      <h3>일반트랙 기준 자금 구성 예시</h3>
+      <div class="tscroll" style="border:0">
+        <table style="min-width:auto">
+          <tbody>
+            <tr><td>운영사 선투자 <span style="color:var(--dim)">Pre-investment</span></td><td class="num"><strong>2억원 이상</strong><br><span style="color:var(--dim);font-size:11px">비수도권 1억원 이상</span></td></tr>
+            <tr><td>정부지원 연구개발비 (A)</td><td class="num"><strong>최대 8억원</strong><br><span style="color:var(--dim);font-size:11px">총 연구개발비의 75% 이내</span></td></tr>
+            <tr><td>기관부담 연구개발비 (B)</td><td class="num"><strong>25% 이상</strong><br><span style="color:var(--dim);font-size:11px">현금은 B의 10% 이상, 나머지 현물 가능</span></td></tr>
+            <tr><td>총 연구개발비 (A+B)</td><td class="num"><strong>약 10.7억원 규모</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:12px">
+        <b>설명 포인트</b> — 기관부담금 중 대부분은 <b>인건비·장비 등 현물(in-kind)</b>로 인정되므로
+        실제 추가 현금 부담은 생각보다 크지 않습니다. 다만 현금 최소 비율은 반드시 확보해야 합니다.
+      </div>
+    </div>
+    <div class="card">
+      <h3>지분 관련 필수 조건 <span class="badge b-core">CRITICAL</span></h3>
+      <div class="row"><span class="rk">운영사 지분</span><span class="rv"><b>30% 이하</b> 유지 (컨소시엄 합산 기준)<br><span style="color:var(--dim);font-size:11px">Operator's stake must stay at or below 30%</span></span></div>
+      <div class="row"><span class="rk">창업팀 지분</span><span class="rv"><b>60% 이상</b>을 대표자 등 창업기업 구성원 <b>2인 이상</b>이 보유<br><span style="color:var(--dim);font-size:11px">Founding team must hold 60%+, shared by 2 or more members</span></span></div>
+      <div class="row"><span class="rk">유지 기간</span><span class="rv">추천 마감일부터 <b>최종 선정 후 협약체결일까지</b> 지분율 유지 의무</span></div>
+      <div class="row"><span class="rk">투자 취소 시</span><span class="rv" style="color:var(--warn)">선정 이후 투자계약이 취소되면 <b>정부지원금 지급 중단 및 선정 취소</b></span></div>
+      <div class="row"><span class="rk">투자 조건</span><span class="rv">금액·지분율 등 세부 조건은 운영사–창업기업 간 <b>자율 협의</b> (총괄 운영지침 준수 전제)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. 로드맵 ===== -->
+<section id="roadmap">
+  <h2>성장 단계별 로드맵 <small>Full life-cycle growth roadmap</small></h2>
+  <p class="sec-desc">
+    2026년 개편의 핵심은 단발성 지원이 아니라 <b>단계를 밟아 올라가는 사다리 구조</b>라는 점입니다.
+    고객사에게는 "지금 어느 칸에 서 있고, 다음 칸은 무엇인가"로 설명하는 것이 가장 효과적입니다.
+  </p>
+  <div class="road">
+    <div class="rstage"><div class="rh" style="background:var(--c6)">STAGE 0 · 예비</div><div class="rb">
+      <div class="rn">프리팁스 Pre-TIPS</div><div class="re">Preliminary stage</div>
+      <ul><li>비수도권 창업 3년 이내</li><li>사업화자금 최대 1억원</li><li>팁스 지원 시 가점 2점</li></ul></div></div>
+    <div class="rstage"><div class="rh" style="background:var(--c1)">STAGE 1 · 창업</div><div class="rb">
+      <div class="rn">팁스 일반트랙</div><div class="re">TIPS General Track</div>
+      <ul><li>운영사 투자 2억원 이상</li><li>2년 최대 8억원 R&amp;D</li><li>연 800개 내외 선정</li></ul></div></div>
+    <div class="rstage"><div class="rh" style="background:var(--c2)">STAGE 2 · 심화</div><div class="rb">
+      <div class="rn">딥테크트랙</div><div class="re">Deep-tech Track</div>
+      <ul><li>일반트랙 '완료' 판정 필수</li><li>후속투자 5억원 이상</li><li>3년 최대 15억원</li></ul></div></div>
+    <div class="rstage"><div class="rh" style="background:var(--c3)">STAGE 3 · 성장</div><div class="rb">
+      <div class="rn">스케일업 팁스</div><div class="re">Scale-up TIPS</div>
+      <ul><li>투자 10억원 이상</li><li>3년 20억(일반)~30억(특화)</li><li>연 300개 내외</li></ul></div></div>
+    <div class="rstage"><div class="rh" style="background:var(--c4)">STAGE 4 · 글로벌</div><div class="rb">
+      <div class="rn">글로벌 팁스</div><div class="re">Global TIPS</div>
+      <ul><li>투자 15억원 + 해외투자</li><li>4년 50억(일반)~60억(특화)</li><li>2026 신설</li></ul></div></div>
+    <div class="rstage"><div class="rh" style="background:var(--c5)">연계 · 비R&amp;D</div><div class="rb">
+      <div class="rn">사업화 · 해외마케팅</div><div class="re">Post / Commercialization</div>
+      <ul><li>팁스 R&amp;D 협약(완료) 기업</li><li>각 10개월 · 최대 1.5억원</li><li>합계 최대 3억원</li></ul></div></div>
+  </div>
+</section>
+
+<!-- ===== 4. 사업 종류 ===== -->
+<section id="programs">
+  <h2>지원사업 종류 상세 <small>Program breakdown</small></h2>
+  <p class="sec-desc">각 트랙의 지원 규모·기간·핵심 요건입니다. 금액은 모두 정부지원 연구개발비 기준입니다.</p>
+
+  <div class="grid2">
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c1)"></div>
+      <div class="ph">
+        <div class="pname">팁스 R&amp;D 일반트랙 <span class="badge b-up">8억 상향</span></div>
+        <div class="pen">TIPS R&amp;D — General Track</div>
+        <div class="pamt">최대 8억원 <span>/ 최대 2년(24개월)</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">지원대상</span><span class="rv">팁스 운영사로부터 투자 및 추천을 받은 (예비)창업기업</span></div>
+        <div class="row"><span class="rk">선투자</span><span class="rv"><b>2억원 이상</b> (비수도권 본사 <b>1억원 이상</b>)</span></div>
+        <div class="row"><span class="rk">업력</span><span class="rv">창업 7년 이내 <span style="color:var(--dim)">(신산업 분야는 10년 이내 인정)</span></span></div>
+        <div class="row"><span class="rk">매출</span><span class="rv">직전 연도 매출액 20억원 미만</span></div>
+        <div class="row"><span class="rk">기업부담</span><span class="rv">총 연구개발비의 25% 이상</span></div>
+        <div class="row"><span class="rk">예산·규모</span><span class="rv">총 1,624억원(신규) · 연 800개 내외</span></div>
+        <div class="row"><span class="rk">접수</span><span class="rv">1·2·3분기 각 1회 (연 3회) · IRIS 접수</span></div>
+      </div>
+    </article>
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c2)"></div>
+      <div class="ph">
+        <div class="pname">팁스 R&amp;D 딥테크트랙 <span class="badge b-new">자격 변경</span></div>
+        <div class="pen">TIPS R&amp;D — Deep-tech Track</div>
+        <div class="pamt">최대 15억원 <span>/ 최대 3년(36개월)</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">지원대상</span><span class="rv"><b>일반트랙 최종평가 '완료' 판정</b>을 받은 12대 신산업 분야 창업기업</span></div>
+        <div class="row"><span class="rk">후속투자</span><span class="rv">협약 이후 <b>5억원 이상</b> 유치 <span style="color:var(--dim)">(팁스 운영사가 아닌 투자사 투자도 인정)</span></span></div>
+        <div class="row"><span class="rk">추천</span><span class="rv">일반트랙 당시 운영사 등 지분 보유 운영사</span></div>
+        <div class="row"><span class="rk">매출</span><span class="rv">20억원 이상 기업도 지원 가능 <span class="badge b-up">완화</span></span></div>
+        <div class="row"><span class="rk">필수</span><span class="rv" style="color:var(--warn)"><b>퇴직연금제도 도입 필수</b></span></div>
+        <div class="row"><span class="rk">평가</span><span class="rv">기술성·사업성 통합 1회 대면평가 <span style="color:var(--dim)">(기존 2회 → 1회)</span></span></div>
+        <div class="row"><span class="rk">규모</span><span class="rv">분기별 60개 내외 선정</span></div>
+      </div>
+    </article>
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c3)"></div>
+      <div class="ph">
+        <div class="pname">스케일업 팁스 <span class="badge b-up">대폭 확대</span></div>
+        <div class="pen">Scale-up TIPS</div>
+        <div class="pamt">최대 20~30억원 <span>/ 3년</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">지원대상</span><span class="rv">스케일업 단계의 기술집약형 유망 중소·벤처기업</span></div>
+        <div class="row"><span class="rk">선투자</span><span class="rv">운영사로부터 <b>10억원 이상</b> (비수도권 <b>7억원 이상</b>)</span></div>
+        <div class="row"><span class="rk">지원액</span><span class="rv">일반형 20억원 / 특화형 30억원</span></div>
+        <div class="row"><span class="rk">규모</span><span class="rv">연 300개 내외 <span style="color:var(--dim)">(기존 152개)</span></span></div>
+        <div class="row"><span class="rk">부가지원</span><span class="rv">지분투자 연계, 경연 IR, 글로벌 밋업, 1:1 멘토링</span></div>
+        <div class="row"><span class="rk">주관</span><span class="rv">한국벤처캐피탈협회(KVCA) · scaleuptips.or.kr</span></div>
+      </div>
+    </article>
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c4)"></div>
+      <div class="ph">
+        <div class="pname">글로벌 팁스 <span class="badge b-new">2026 신설</span></div>
+        <div class="pen">Global TIPS</div>
+        <div class="pamt">최대 50~60억원 <span>/ 4년</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">지원대상</span><span class="rv">해외 시장 진출을 목표로 하는 성장 단계 기업</span></div>
+        <div class="row"><span class="rk">선투자</span><span class="rv">운영사로부터 <b>15억원 이상</b> (비수도권 <b>10억원 이상</b>) + 해외투자 유치</span></div>
+        <div class="row"><span class="rk">해외VC</span><span class="rv">해외 VC 선투자 요건 <b>100만 달러</b> 수준으로 상향 <span style="color:var(--dim)">(기존 30만 달러)</span></span></div>
+        <div class="row"><span class="rk">지원액</span><span class="rv">일반형 50억원 / 특화형 60억원 (연구개발비의 75% 이내)</span></div>
+        <div class="row"><span class="rk">규모</span><span class="rv">연 100개 내외 · 상·하반기 각 45개(일반), 상반기 5개(특화)</span></div>
+        <div class="row"><span class="rk">참고</span><span class="rv">기존 팁스 R&amp;D 글로벌트랙은 <b>본 사업으로 통합</b>, 신규 과제 없음</span></div>
+      </div>
+    </article>
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c5)"></div>
+      <div class="ph">
+        <div class="pname">비R&amp;D 연계사업</div>
+        <div class="pen">Commercialization &amp; Global Marketing</div>
+        <div class="pamt">합계 최대 3억원 <span>/ 각 10개월</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">지원대상</span><span class="rv">2025년까지 팁스 R&amp;D(일반·딥테크·글로벌)에 협약(완료)한 창업기업</span></div>
+        <div class="row"><span class="rk">구성</span><span class="rv">창업사업화 최대 1.5억원 + 해외마케팅 최대 1.5억원</span></div>
+        <div class="row"><span class="rk">기업부담</span><span class="rv">총 사업비의 30% 이상</span></div>
+        <div class="row"><span class="rk">평가</span><span class="rv">서류평가 <span style="color:var(--dim)">(기존 대면평가 → 변경)</span></span></div>
+        <div class="row"><span class="rk">예산</span><span class="rv">총 650억원(신규) · 1분기 1회 접수</span></div>
+      </div>
+    </article>
+
+    <article class="pcard">
+      <div class="pbar" style="background:var(--c6)"></div>
+      <div class="ph">
+        <div class="pname">딥테크 챌린지 프로젝트(DCP)</div>
+        <div class="pen">Deep-tech Challenge Project</div>
+        <div class="pamt">최대 50~200억원 <span>/ 3~4년</span></div>
+      </div>
+      <div class="pb">
+        <div class="row"><span class="rk">기술도전형</span><span class="rv">선투자 20억원 이상 · 3년 최대 50억원 · 35개 내외<br><span style="color:var(--dim)">Top-down RFP 방식, 대학·연구기관 컨소시엄 구성</span></span></div>
+        <div class="row"><span class="rk">생태계혁신형</span><span class="rv">선투자 30억원 · 4년 최대 200억원 · 5개 내외 <span class="badge b-new">신설</span><br><span style="color:var(--dim)">AI·디지털, 제조·방산·로봇, 제약·바이오, 첨단소재·부품, 탄소·에너지</span></span></div>
+        <div class="row"><span class="rk">추진방식</span><span class="rv">1단계 PoC·PoM(최대 6개월) 및 투자매칭 → 최종 선정 후 본 R&amp;D</span></div>
+        <div class="row"><span class="rk">대상</span><span class="rv">다수 기업이 협업하는 대형 빅프로젝트</span></div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3>12대 신산업 분야 <small style="font-weight:500;color:var(--dim);font-size:11px">12 New Industry Sectors — 딥테크트랙 대상</small></h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">AI</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">반도체</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">양자·보안</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">로봇</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">모빌리티</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">생명·신약</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">헬스케어</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">콘텐츠</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">방산·우주항공·해양</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">친환경</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">에너지·핵융합</span>
+      <span class="badge b-core" style="font-size:11.5px;padding:6px 12px;margin:0">센서·공정</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. 비교표 ===== -->
+<section id="compare">
+  <h2>트랙별 한눈에 비교 <small>Side-by-side comparison</small></h2>
+  <p class="sec-desc">상담 자리에서 이 표 하나만 띄워도 대부분의 질문이 정리됩니다.</p>
+  <div class="tscroll">
+    <table>
+      <thead><tr>
+        <th>구분<br><span style="font-weight:500">Track</span></th>
+        <th>선투자 요건<br><span style="font-weight:500">Pre-investment</span></th>
+        <th>지원 규모<br><span style="font-weight:500">Grant</span></th>
+        <th>기간</th><th>업력</th><th>핵심 진입 조건</th>
+      </tr></thead>
+      <tbody>
+        <tr><td><strong>프리팁스</strong><br><span style="color:var(--dim)">Pre-TIPS</span></td>
+            <td class="num">투자유치 이력</td><td class="num">최대 1억원<br><span style="color:var(--dim)">사업화자금</span></td><td class="num">8개월</td><td class="num">3년 이내</td>
+            <td>비수도권 소재 초기 창업기업</td></tr>
+        <tr><td><strong>일반트랙</strong><br><span style="color:var(--dim)">General</span></td>
+            <td class="num">2억원 이상<br><span style="color:var(--dim)">비수도권 1억원</span></td><td class="num"><strong>최대 8억원</strong></td><td class="num">2년</td><td class="num">7년<br><span style="color:var(--dim)">(신산업 10년)</span></td>
+            <td>운영사 투자 + 추천, 매출 20억 미만</td></tr>
+        <tr><td><strong>딥테크트랙</strong><br><span style="color:var(--dim)">Deep-tech</span></td>
+            <td class="num">후속투자 5억원 이상</td><td class="num"><strong>최대 15억원</strong></td><td class="num">3년</td><td class="num">7년<br><span style="color:var(--dim)">(신산업 10년)</span></td>
+            <td>일반트랙 '완료' + 12대 신산업 + 퇴직연금</td></tr>
+        <tr><td><strong>스케일업 팁스</strong><br><span style="color:var(--dim)">Scale-up</span></td>
+            <td class="num">10억원 이상<br><span style="color:var(--dim)">비수도권 7억원</span></td><td class="num"><strong>20~30억원</strong></td><td class="num">3년</td><td class="num">—</td>
+            <td>기술집약형 유망 중소·벤처기업</td></tr>
+        <tr><td><strong>글로벌 팁스</strong><br><span style="color:var(--dim)">Global</span></td>
+            <td class="num">15억원 이상 + 해외투자<br><span style="color:var(--dim)">비수도권 10억원</span></td><td class="num"><strong>50~60억원</strong></td><td class="num">4년</td><td class="num">—</td>
+            <td>해외 VC 투자 유치, 글로벌 진출 계획</td></tr>
+        <tr><td><strong>DCP</strong><br><span style="color:var(--dim)">Challenge</span></td>
+            <td class="num">20억 / 30억원 이상</td><td class="num"><strong>50~200억원</strong></td><td class="num">3~4년</td><td class="num">—</td>
+            <td>컨소시엄 구성, Top-down RFP 대응</td></tr>
+        <tr><td><strong>비R&amp;D 연계</strong><br><span style="color:var(--dim)">Post</span></td>
+            <td class="num">—</td><td class="num">합계 3억원</td><td class="num">각 10개월</td><td class="num">—</td>
+            <td>팁스 R&amp;D 협약(완료) 이력</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== 6. 매칭 조건 ===== -->
+<section id="match">
+  <h2>매칭 조건 체크리스트 <small>Eligibility checklist</small></h2>
+  <p class="sec-desc">
+    일반트랙 기준 <b>동시에 모두 충족</b>해야 하는 필수 요건입니다. 하나라도 걸리면 사전검토 단계에서 탈락합니다.
+  </p>
+  <div class="grid2">
+    <div class="card">
+      <h3 style="color:var(--ok)">✓ 반드시 충족해야 하는 것</h3>
+      <div class="row"><span class="rk">투자·추천</span><span class="rv">팁스 운영사로부터 투자(확약) 후 추천 — <b>추천은 1개 운영사에서만</b> 받아야 함</span></div>
+      <div class="row"><span class="rk">팀 구성</span><span class="rv">창업기업 구성원 <b>2인 이상</b> (예비창업자는 선정 후 법인 설립 조건)</span></div>
+      <div class="row"><span class="rk">지분 구조</span><span class="rv">창업팀 60% 이상 / 운영사 30% 이하</span></div>
+      <div class="row"><span class="rk">업력</span><span class="rv">창업 후 7년 이내 (신산업 창업 분야는 10년 이내)</span></div>
+      <div class="row"><span class="rk">매출</span><span class="rv">직전 연도 매출액 20억원 미만</span></div>
+      <div class="row"><span class="rk">투자 시점</span><span class="rv">추천 마감일 기준 <b>3년 이내</b>의 투자만 인정</span></div>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--no)">✕ 지원 제외 사유</h3>
+      <div class="row"><span class="rk">중복</span><span class="rv">팁스 R&amp;D(일반·딥테크·글로벌·스케일업)에 선정되어 지원받은 기업은 <b>재참여 불가</b></span></div>
+      <div class="row"><span class="rk">매출</span><span class="rv">제안 아이템 연관 직전 연도 매출액 <b>10억원 이상</b></span></div>
+      <div class="row"><span class="rk">수출</span><span class="rv">제안 아이템 연관 직전 연도 수출액 <b>50만 달러 이상</b></span></div>
+      <div class="row"><span class="rk">누적투자</span><span class="rv">접수마감일 기준 누적 투자유치금액 <b>50억원 이상</b></span></div>
+      <div class="row"><span class="rk">업종</span><span class="rv">중소기업창업 지원법 시행령상 창업 제외 업종</span></div>
+      <div class="row"><span class="rk">제재</span><span class="rv">국가연구개발사업 참여제한 중, 임금 체불사업주 명단 등재</span></div>
+    </div>
+  </div>
+  <div class="note warnbox" style="margin-top:14px">
+    <b>⚠ 가장 흔한 탈락 사유</b> — ① 이미 매출이 나오는 아이템으로 신청(사업화 성공조건 10억 초과 시 평가 대상 제외),
+    ② 운영사 지분이 30%를 넘는 투자 계약 구조, ③ 누적 투자 50억원 초과로 "초기기업" 범주 이탈,
+    ④ 복수 운영사에게 동시 추천 요청. 투자 계약서 작성 <b>전에</b> 반드시 요건을 확인하도록 안내하십시오.
+  </div>
+</section>
+
+<!-- ===== 7. 자가진단 ===== -->
+<section id="diag">
+  <h2>자격 자가진단 <small>Quick eligibility simulator</small></h2>
+  <p class="sec-desc">
+    고객사 정보를 입력하면 어떤 트랙에 매칭되는지 즉시 확인할 수 있습니다.
+    <b>참고용 시뮬레이션</b>이며 최종 판단은 반드시 해당 연도 공고문 기준으로 하셔야 합니다.
+  </p>
+  <div class="diag">
+    <div class="fields">
+      <div class="field"><label>본사 소재지 · Location</label>
+        <select id="f-loc"><option value="metro">수도권 (서울·경기·인천)</option><option value="non">비수도권</option></select></div>
+      <div class="field"><label>업력(년) · Years since founding</label>
+        <input id="f-age" type="number" value="3" min="0" max="30" step="1"></div>
+      <div class="field"><label>12대 신산업 분야 여부</label>
+        <select id="f-deep"><option value="n">해당 없음</option><option value="y">해당함</option></select></div>
+      <div class="field"><label>운영사·투자사 유치액(억원)</label>
+        <input id="f-inv" type="number" value="2" min="0" max="500" step="0.5"></div>
+      <div class="field"><label>해외 VC 투자 유치</label>
+        <select id="f-glob"><option value="n">없음</option><option value="y">있음</option></select></div>
+      <div class="field"><label>직전 연도 매출(억원)</label>
+        <input id="f-rev" type="number" value="0" min="0" max="1000" step="0.5"></div>
+      <div class="field"><label>누적 투자유치액(억원)</label>
+        <input id="f-cum" type="number" value="2" min="0" max="2000" step="1"></div>
+      <div class="field"><label>팁스 수행 이력 · TIPS history</label>
+        <select id="f-hist">
+          <option value="none">없음</option>
+          <option value="ongoing">일반트랙 수행 중</option>
+          <option value="done">일반트랙 '완료' 판정</option>
+          <option value="other">기타 팁스 R&amp;D 수행</option>
+        </select></div>
+    </div>
+    <div class="results" id="results"></div>
+    <div class="note" style="margin-top:14px;font-size:11.5px">
+      본 진단은 공고문상 주요 정량 요건만 반영한 것으로, 퇴직연금 도입 여부·업종 제한·운영사 추천 확보 등
+      정성 요건은 포함되어 있지 않습니다. <span style="color:var(--dim)">Simulation only — not an official determination.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. 가점 / 제외 ===== -->
+<section id="bonus">
+  <h2>가점 체계 <small>Bonus points (일반트랙, 최대 5점)</small></h2>
+  <p class="sec-desc">
+    종합평점 = 선정평가(100%) + 가점(최대 5점). 2026년부터 합산 한도가 3점 → <b>5점으로 확대</b>되어
+    가점 설계만으로도 당락이 갈릴 수 있습니다.
+  </p>
+  <div class="tscroll">
+    <table>
+      <thead><tr><th>분야</th><th>우대 사항</th><th style="width:70px">가점</th><th>비고</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="2"><strong>지역균형</strong><br><span style="color:var(--dim)">최대 5점</span></td>
+            <td>본사가 비수도권 소재 + 협약기간 중 잔류 확약</td><td class="num"><strong>최대 3점</strong></td>
+            <td>비수도권 기업이 전체 선정물량 50% 초과 시 2점</td></tr>
+        <tr><td>공장이 비수도권 소재 + 잔류 확약</td><td class="num">2점</td><td>공장등록증명서 제출</td></tr>
+        <tr><td><strong>일자리 창출</strong></td><td>내일채움공제 가입</td><td class="num">1점</td><td>중소벤처기업진흥공단 확인</td></tr>
+        <tr><td><strong>연계사업 성과</strong></td><td>프리팁스 성과평가 "성공" 판정</td><td class="num">2점</td><td>창업진흥원 확인</td></tr>
+        <tr><td><strong>사회적 가치</strong></td><td>기후테크·소셜벤처 등 ESG 분야 영위 <span class="badge b-new">신설</span></td><td class="num">2점</td>
+            <td>전체 선정물량의 10% 달성 시까지만 부여</td></tr>
+        <tr><td rowspan="2"><strong>기타</strong></td><td>벤처기업 인증 또는 이노비즈 인증 <span class="badge b-new">신설</span></td><td class="num">최대 1점</td><td>벤처기업협회 / 이노비즈협회</td></tr>
+        <tr><td>퇴직연금제도 도입 <span class="badge b-new">신설</span></td><td class="num">1점</td><td>고용노동부 확인</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note" style="margin-top:14px">
+    <b>실무 팁</b> — 비수도권 본사(3점) + ESG(2점) 조합만으로 상한 5점을 채울 수 있습니다.
+    벤처·이노비즈 인증과 퇴직연금은 준비 기간이 짧으므로 <b>접수 전 확보 가능한 가점</b>부터 챙기도록 안내하는 것이 효과적입니다.
+  </div>
+</section>
+
+<!-- ===== 9. 절차 / 일정 ===== -->
+<section id="process">
+  <h2>신청 절차 및 일정 <small>Process &amp; timeline</small></h2>
+  <p class="sec-desc">운영사 추천이 출발점입니다. 기업이 단독으로 직접 신청할 수 없다는 점이 다른 정부 R&amp;D와 가장 다른 부분입니다.</p>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><div class="t">창업기업 추천</div><div class="e">Recommendation</div><div class="d">운영사 → 업무지원기관<br>연간 T/O 범위 내 1.2~1.5배수</div></div>
+    <div class="step"><div class="n">2</div><div class="t">신청 · 접수</div><div class="e">Application</div><div class="d">창업기업 → 전문기관<br><b>IRIS 시스템</b> 등록 필수</div></div>
+    <div class="step"><div class="n">3</div><div class="t">사전검토</div><div class="e">Pre-screening</div><div class="d">투자계약 적절성, 지분율, 신청자격, 과제 차별성 검토</div></div>
+    <div class="step"><div class="n">4</div><div class="t">선정평가</div><div class="e">Evaluation</div><div class="d">운영사(시장성) + 창업기업(기술성) 발표·질의응답</div></div>
+    <div class="step"><div class="n">5</div><div class="t">선정통보</div><div class="e">Notification</div><div class="d">승인: 중기부<br>통보: 전문기관</div></div>
+    <div class="step"><div class="n">6</div><div class="t">협약체결</div><div class="e">Agreement</div><div class="d">정부지원금 지급 및 기관부담금 납부</div></div>
+    <div class="step"><div class="n">7</div><div class="t">사업수행</div><div class="e">Execution</div><div class="d">보육공간 입주, 연차평가, 최종평가</div></div>
+  </div>
+
+  <h3 style="margin-top:24px">2026년 모집 일정 <small style="font-weight:500;color:var(--dim);font-size:11px">FY2026 schedule (참고용)</small></h3>
+  <div class="tscroll">
+    <table>
+      <thead><tr><th>사업</th><th>구분</th><th>접수</th><th>평가</th><th>협약</th><th>선정 규모</th></tr></thead>
+      <tbody>
+        <tr><td rowspan="4"><strong>팁스 R&amp;D</strong></td><td>일반 1분기</td><td class="num">2월</td><td class="num">3~4월</td><td class="num">5월</td><td class="num">140개 내외</td></tr>
+        <tr><td>일반 2분기</td><td class="num">5월</td><td class="num">6~7월</td><td class="num">8월</td><td class="num">240개 내외</td></tr>
+        <tr><td>일반 3분기</td><td class="num">7월</td><td class="num">8~9월</td><td class="num">10월</td><td class="num">240개 내외</td></tr>
+        <tr><td>딥테크트랙</td><td class="num" colspan="3">분기별 접수</td><td class="num">분기별 60개 내외</td></tr>
+        <tr><td rowspan="2"><strong>스케일업 팁스</strong></td><td>일반형</td><td class="num" colspan="3">상반기 5월 / 하반기 7월</td><td class="num">각 100개 내외</td></tr>
+        <tr><td>특화형</td><td class="num" colspan="3">상·하반기</td><td class="num">각 25개 내외</td></tr>
+        <tr><td rowspan="2"><strong>글로벌 팁스</strong></td><td>일반형</td><td class="num" colspan="3">상·하반기</td><td class="num">각 45개 내외</td></tr>
+        <tr><td>특화형</td><td class="num" colspan="3">상반기</td><td class="num">5개 내외</td></tr>
+        <tr><td><strong>비R&amp;D 연계</strong></td><td>사업화·해외마케팅</td><td class="num" colspan="3">1분기 1회</td><td class="num">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note warnbox" style="margin-top:12px">
+    <b>⚠ 예산 소진 시 조기 마감</b>될 수 있으며 일정은 변경될 수 있습니다. 접수 창구는 IRIS(www.iris.go.kr) →
+    사업정보 → 사업공고이며, 스케일업·글로벌·DCP는 <b>'투·융자 연계 기술개발'</b>로 검색해야 합니다.
+    선정평가 이의신청은 1회만 가능합니다.
+  </div>
+</section>
+
+<!-- ===== 10. 상담 포인트 ===== -->
+<section id="talking">
+  <h2>고객사 상담 포인트 <small>Key talking points</small></h2>
+  <p class="sec-desc">실제 미팅에서 반복적으로 나오는 질문과 답변 프레임입니다.</p>
+  <div class="grid2">
+    <div class="tp"><div class="q">Q. 우리가 직접 신청하면 안 되나요?</div>
+      <div class="a">안 됩니다. <b>운영사의 투자와 추천이 신청의 전제 조건</b>입니다. 따라서 팁스 준비의 실질적 첫 단계는 서류 작성이 아니라 <b>운영사 IR과 투자 유치</b>입니다. 현재 활동 중인 운영사 목록은 jointips.or.kr의 ABOUT TIPS – PARTNERS에서 확인할 수 있습니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 여러 운영사에 동시에 제안해도 되나요?</div>
+      <div class="a">투자 제안은 여러 곳에 가능하지만, <b>팁스 지원을 위한 추천은 반드시 1개 운영사에서만</b> 받아야 합니다. 중복 추천은 문제가 되므로 최종 파트너를 확정한 뒤 진행해야 합니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 지분을 얼마나 내주게 되나요?</div>
+      <div class="a">금액과 지분율은 운영사와 <b>자율 협의</b>이며, 운영사 지분율은 30%를 넘을 수 없습니다. 통상 2억원 투자에 한 자릿수~10%대에서 형성되지만 기업가치에 따라 다릅니다. 정부 R&amp;D 자금 자체는 <b>지분 희석이 없는 출연금</b>이라는 점이 핵심 메리트입니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 8억원을 현금으로 다 받는 건가요?</div>
+      <div class="a">아닙니다. 8억원은 <b>총 연구개발비의 75% 이내</b>인 정부 몫이고, 기업이 25% 이상을 부담해야 총액이 완성됩니다. 다만 기업 부담분의 상당 부분은 인건비 등 <b>현물로 인정</b>되고 현금은 기관부담금의 10% 이상만 있으면 됩니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 이미 매출이 꽤 나오는데 가능한가요?</div>
+      <div class="a">일반트랙은 직전 연도 매출 20억원 미만이어야 하고, <b>제안 아이템과 연관된 매출이 10억원 이상이면 평가 대상에서 제외</b>될 수 있습니다. 매출이 성숙한 기업은 일반트랙보다 <b>스케일업 팁스</b> 쪽이 적합합니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 비수도권이면 유리한가요?</div>
+      <div class="a">두 가지 면에서 명확히 유리합니다. ① 선투자 요건이 <b>2억 → 1억원으로 완화</b>되고, ② 지역균형 <b>가점 최대 3점</b>을 받습니다. 프리팁스도 비수도권 전용이므로 사다리 진입 자체가 수월합니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 딥테크트랙에 바로 지원할 수 있나요?</div>
+      <div class="a">2026년부터 불가능합니다. <b>일반트랙을 수행해 '완료' 판정을 받은 기업만</b> 지원할 수 있도록 바뀌었습니다. 대신 매출 20억원 이상 기업도 지원 가능해지는 등 다른 요건은 완화되었습니다.</div></div>
+
+    <div class="tp"><div class="q">Q. 선정 후 투자가 무산되면요?</div>
+      <div class="a">선정 이후 투자계약이 취소되면 <b>정부지원 연구개발비 지급이 중단되고 선정도 취소</b>됩니다. 투자 계약의 확정성과 실제 납입 일정 관리가 매우 중요합니다.</div></div>
+  </div>
+</section>
+
+<!-- ===== 11. 링크 ===== -->
+<section id="links">
+  <h2>공식 사이트 바로가기 <small>Official links</small></h2>
+  <div class="grid3">
+    <a class="lnk" href="https://www.jointips.or.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">TIPS 공식 홈페이지</span><span class="le">jointips.or.kr · 운영사 현황(PARTNERS)</span></span>↗</a>
+    <a class="lnk" href="https://scaleuptips.or.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">스케일업 팁스</span><span class="le">scaleuptips.or.kr · KVCA</span></span>↗</a>
+    <a class="lnk" href="https://www.iris.go.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">IRIS 범부처통합연구지원시스템</span><span class="le">iris.go.kr · 접수 창구</span></span>↗</a>
+    <a class="lnk" href="https://www.tipa.or.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">중소기업기술정보진흥원(TIPA)</span><span class="le">tipa.or.kr · 전문기관</span></span>↗</a>
+    <a class="lnk" href="https://www.smtech.go.kr/front/ifg/no/notice02_intro.do" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">SMTECH R&amp;D 사업공고</span><span class="le">smtech.go.kr</span></span>↗</a>
+    <a class="lnk" href="https://www.mss.go.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">중소벤처기업부</span><span class="le">mss.go.kr · 주관부처</span></span>↗</a>
+    <a class="lnk" href="https://www.bizinfo.go.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">기업마당 Bizinfo</span><span class="le">bizinfo.go.kr · 공고 원문</span></span>↗</a>
+    <a class="lnk" href="https://www.k-startup.go.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">K-Startup</span><span class="le">k-startup.go.kr · 프리팁스 접수</span></span>↗</a>
+    <a class="lnk" href="https://www.kban.or.kr/" target="_blank" rel="noopener noreferrer">
+      <span class="lt"><span class="lk">한국엔젤투자협회</span><span class="le">kban.or.kr · 업무지원기관</span></span>↗</a>
+  </div>
+</section>
+
+<footer>
+  본 자료는 <b>2026년 팁스(TIPS) 창업기업 지원계획 수정 공고</b> 및 관련 기관 공식 발표 자료를 기준으로 정리한 <b>참고용 요약본</b>입니다.
+  최종 확인 2026년 8월. 지원 금액·요건·일정은 공고 차수 및 사업별 세부 공고에 따라 달라질 수 있으므로,
+  실제 신청 및 의사결정 시에는 반드시 해당 공고문 원문을 확인하시기 바랍니다.<br>
+  This document is an unofficial summary based on the FY2026 TIPS program announcement. Always refer to the official announcement for application decisions.
+</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const F = ['f-loc','f-age','f-deep','f-inv','f-glob','f-rev','f-cum','f-hist'];
+
+function diagnose(){
+  const loc  = $('f-loc').value, age = +$('f-age').value, deep = $('f-deep').value === 'y';
+  const inv  = +$('f-inv').value, glob = $('f-glob').value === 'y';
+  const rev  = +$('f-rev').value, cum = +$('f-cum').value, hist = $('f-hist').value;
+  const nonMetro = loc === 'non';
+  const ageLimit = deep ? 10 : 7;
+  const out = [];
+
+  /* --- Pre-TIPS --- */
+  (function(){
+    const c = [];
+    if(!nonMetro) c.push('비수도권 소재 기업만 대상');
+    if(age > 3) c.push('업력 3년 초과');
+    if(hist !== 'none') c.push('팁스 R&D 수행 이력 보유');
+    out.push({n:'프리팁스 (Pre-TIPS)', e:'사업화자금 최대 1억원 / 8개월', c:c,
+      ok:'비수도권 초기기업 요건 충족 — 팁스 진입 전 사업화자금 확보 및 가점 2점 확보 가능'});
+  })();
+
+  /* --- 일반트랙 --- */
+  (function(){
+    const c = [], need = nonMetro ? 1 : 2;
+    if(hist === 'done' || hist === 'ongoing' || hist === 'other') c.push('팁스 R&D 수행 이력 보유(재참여 불가)');
+    if(age > ageLimit) c.push(`업력 ${ageLimit}년 초과`);
+    if(inv < need) c.push(`운영사 선투자 ${need}억원 이상 필요 (현재 ${inv}억원)`);
+    if(rev >= 20) c.push('직전 연도 매출 20억원 이상');
+    if(cum >= 50) c.push('누적 투자유치 50억원 이상');
+    out.push({n:'팁스 R&D 일반트랙', e:'최대 8억원 / 2년', c:c,
+      ok:`정량 요건 충족 — 운영사 추천 확보가 다음 과제입니다 (선투자 기준 ${need}억원)`});
+  })();
+
+  /* --- 딥테크 --- */
+  (function(){
+    const c = [];
+    if(hist !== 'done') c.push("일반트랙 '완료' 판정 필요");
+    if(!deep) c.push('12대 신산업 분야 아님');
+    if(age > ageLimit) c.push(`업력 ${ageLimit}년 초과`);
+    if(inv < 5) c.push(`후속투자 5억원 이상 필요 (현재 ${inv}억원)`);
+    out.push({n:'팁스 R&D 딥테크트랙', e:'최대 15억원 / 3년', c:c,
+      ok:'요건 충족 — 퇴직연금제도 도입 여부를 반드시 함께 확인하십시오'});
+  })();
+
+  /* --- 스케일업 --- */
+  (function(){
+    const c = [], need = nonMetro ? 7 : 10;
+    if(inv < need) c.push(`선투자 ${need}억원 이상 필요 (현재 ${inv}억원)`);
+    out.push({n:'스케일업 팁스', e:'일반 20억원 / 특화 30억원 · 3년', c:c,
+      ok:`선투자 요건 충족 (기준 ${need}억원) — 매출이 성숙한 기업에 특히 적합`});
+  })();
+
+  /* --- 글로벌 --- */
+  (function(){
+    const c = [], need = nonMetro ? 10 : 15;
+    if(inv < need) c.push(`선투자 ${need}억원 이상 필요 (현재 ${inv}억원)`);
+    if(!glob) c.push('해외 VC 투자 유치 필요 (100만 달러 수준)');
+    out.push({n:'글로벌 팁스', e:'일반 50억원 / 특화 60억원 · 4년', c:c,
+      ok:`요건 충족 — 최대 규모 장기 R&D 트랙 (기준 ${need}억원 + 해외투자)`});
+  })();
+
+  /* --- 비R&D --- */
+  (function(){
+    const c = [];
+    if(hist === 'none') c.push('팁스 R&D 협약(완료) 이력 필요');
+    out.push({n:'비R&D 연계사업 (사업화·해외마케팅)', e:'합계 최대 3억원 / 각 10개월', c:c,
+      ok:'팁스 R&D 이력 보유 — 사업화 및 해외마케팅 자금 연계 신청 가능'});
+  })();
+
+  out.sort((a,b) => a.c.length - b.c.length);
+
+  $('results').innerHTML = out.map(r => {
+    const cls = r.c.length === 0 ? 'y' : (r.c.length === 1 ? 'm' : 'n');
+    const icon = cls === 'y' ? '✓' : (cls === 'm' ? '!' : '–');
+    const msg = r.c.length === 0
+      ? `<b>매칭 가능</b> · ${r.ok}`
+      : `미충족 ${r.c.length}건 — ${r.c.map(x => '<b>' + x + '</b>').join(' / ')}`;
+    return `<div class="res ${cls}">
+      <span class="ic">${icon}</span>
+      <span><span class="rt">${r.n} <span style="font-weight:500;color:var(--dim);font-size:11px">${r.e}</span></span>
+      <span class="rr">${msg}</span></span></div>`;
+  }).join('');
+}
+
+F.forEach(id => { $(id).addEventListener('input', diagnose); $(id).addEventListener('change', diagnose); });
+diagnose();
+</script>
+</body>
+</html>
